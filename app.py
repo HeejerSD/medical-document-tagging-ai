@@ -60,7 +60,8 @@ st.markdown("""
 # NVIDIA MODEL
 # -----------------------
 
-os.environ["NVIDIA_API_KEY"] = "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"
+os.environ["NVIDIA_API_KEY"] = "******"
+
 
 model = "meta/llama-3.2-11b-vision-instruct"
 
